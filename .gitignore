@@ -1,0 +1,28 @@
+# Ignore everything at the repository root by default
+/*
+
+# Tracked root files and directories
+!/.gitignore
+!/.python-version
+!/LICENSE
+!/pyproject.toml
+!/README.md
+!/uv.lock
+!/scripts/
+!/src/
+!/tests/
+!/resources/
+
+# Ignore Python, tooling, and OS artifacts inside tracked directories
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+.ipynb_checkpoints/
+.DS_Store
