@@ -5,7 +5,7 @@
 EPPT is a multimodal cross-attention framework for predicting single-cell transcriptomic log fold-change (LFC) responses to chemical perturbations, including held-out compounds.
 
 For more details:
-* [Paper](https://doi.org/10.xxxx/PAPER_DOI_PLACEHOLDER) *(replace with paper DOI)*
+* [Paper](https://doi.org/10.64898/2026.12.11.773245)
 * [Data, Embeddings, and Checkpoints (Zenodo)](https://doi.org/10.5281/zenodo.24528756)
 
 ## Abstract
