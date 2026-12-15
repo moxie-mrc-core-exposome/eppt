@@ -118,7 +118,7 @@ To rebuild upstream inputs from raw public sources instead of using the Zenodo a
 
 ## License
 
-Provided under the [GNU General Public License v3.0](LICENSE).
+Provided under the [Apache License 2.0](LICENSE).
 
 ## Reference
 
