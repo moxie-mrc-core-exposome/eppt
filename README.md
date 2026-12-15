@@ -126,10 +126,12 @@ Please consider citing our paper:
 
 ```bibtex
 @article{eppt2026,
-  title={EPPT: Exposome Post-Trainer},
-  author={Author List TBD},
-  journal={Journal / Preprint TBD},
+  title={{EPPT}: Combining foundation models with database knowledge to predict the cellular effect of chemical perturbations},
+  author={Daw, Rufus H and Rattray, Magnus},
+  journal={bioRxiv},
   year={2026},
-  doi={10.xxxx/PAPER_DOI_PLACEHOLDER}
+  elocation-id={2026.12.11.773245},
+  doi={10.64898/2026.12.11.773245},
+  url={https://www.biorxiv.org/content/10.64898/2026.12.11.773245v1}
 }
 ```
